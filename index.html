@@ -1,77 +1,64 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>My Portfolio</title>
+<title>Vishal Prathwi Shetty - Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-<div class="box">
-<h2>Try JavaScript!</h2>
-<p id="message">Click the button below 👇</p>
-<button onclick="sayHi()">Click Me</button>
-  body.dark-mode {
-  background: #121212 !important;
-  color: white !important;
-}
-body.dark-mode .box {
-  background: #1e1e1e !important;
-  color: white !important;
-}
-</div>
+body { font-family: Arial; background: #f0f0f0; margin: 0; padding: 20px; text-align: center; }
+.box { background: white; padding: 20px; margin: 15px auto; max-width: 600px; border-radius: 15px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+img { width: 130px; height: 130px; border-radius: 50%; object-fit: cover; }
+.pill { display: inline-block; background: #007bff; color: white; padding: 6px 14px; border-radius: 20px; margin: 4px; font-size: 14px; }
+a { color: #007bff; text-decoration: none; font-weight: bold; }
+button { cursor: pointer; }
 
-<script>
-function sayHi() {
-  document.getElementById("message").innerHTML = "Hello bro! JavaScript is working! 🎉";
-}
-</script>
-<body>
-  <button onclick="toggleDark()" style="position:fixed; top:10px; right:10px; padding:8px 12px; border-radius:20px; cursor:pointer;">🌙 Dark Mode</button>
-  { font-family: Arial; margin: 0; background: #eef2f7; text-align: center; }
-.header { background: #0077b5; color: white; padding: 40px 20px; }
-.header img { width: 120px; height: 120px; border-radius: 50%; border: 4px solid white; }
-.box { background: white; padding: 20px; margin: 20px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
-.skill { display: inline-block; background: #0077b5; color: white; padding: 8px 15px; margin: 5px; border-radius: 20px; }
-button { background: #0077b5; color: white; padding: 12px 25px; border: none; border-radius: 25px; font-size: 16px; }
-  <script>
-function toggleDark() {
-  document.body.classList.toggle("dark-mode");
-}
-</script>
+/* Dark Mode */
+body.dark-mode { background: #121212 !important; color: white !important; }
+body.dark-mode .box { background: #1e1e1e !important; color: white !important; }
 </style>
 </head>
 <body>
 
-<div class="header">
-<img src="myphoto.jpg">
-<h1>Hi, I'm Vishal Prathwi Shetty👋</h1>
-<p>BCA 2nd Year Student | Aspiring Web Developer</p>
-</div>
+<button onclick="toggleDark()" style="position:fixed; top:10px; right:10px; padding:8px 12px; border-radius:20px; cursor:pointer;">🌙 Dark Mode</button>
 
 <div class="box">
-<h2>About Me</h2>
-<p>I'm a BCA student learning HTML, CSS and JavaScript. My goal is to become a Web Developer and build beautiful websites.</p>
+<img src="vishal.jpg" alt="Vishal">
+<h1>Vishal Prathwi Shetty</h1>
+<p>BCA 2nd Year Student | Aspiring Web Developer</p>
+<p>📍 Kanhangad, Kerala</p>
 </div>
 
 <div class="box">
 <h2>My Skills</h2>
-<span class="skill">HTML</span>
-<span class="skill">CSS</span>
-<span class="skill">JavaScript</span>
-<span class="skill">Communication</span>
-<span class="skill">Problem Solving</span>
+<span class="pill">HTML</span>
+<span class="pill">CSS</span>
+<span class="pill">JavaScript</span>
+<span class="pill">GitHub</span>
+<p>📚 Learning: Python + GitHub</p>
+</div>
+
+<div class="box">
+<h2>About Me</h2>
+<p>Hi! I'm a BCA student who loves building websites. I started with HTML & CSS and now learning JavaScript. I want to become a Full Stack Developer.</p>
 </div>
 
 <div class="box">
 <h2>My Projects</h2>
-<p>🚀 <b>Portfolio Website</b> - My first website</p>
-<p>✅ <b><a href="todo.html">To-Do App</a></b> - Add + Delete tasks</p>
-<p>🧮 <b><a href="calculator.html">Calculator App</a></b> - Add, Subtract, Multiply, Divide</p>
-<p>⏳ <b>Weather App</b> - Coming Soon</p>
+<p>🧮 <b>Calculator App</b> - Built with HTML, CSS & JavaScript</p>
+<p>🌐 <b>Portfolio Website</b> - This website, live on GitHub Pages</p>
 </div>
 
 <div class="box">
-<a href="https://www.linkedin.com/in/vishal-prathwi-shetty-7a2094385">
-<button>Connect on LinkedIn</button>
-</a>
+<h2>Let's Connect!</h2>
+<p>📧 Want to work together? Message me on LinkedIn!</p>
+<p><a href="https://www.linkedin.com/in/vishal-prathwi-shetty-7b3a18362">Connect on LinkedIn</a></p>
+<p><a href="https://github.com/vishalshetty89">My GitHub</a></p>
 </div>
+
+<script>
+function toggleDark() {
+  document.body.classList.toggle("dark-mode");
+}
+</script>
 
 </body>
 </html>
