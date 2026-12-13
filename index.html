@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Portfolio</title>
+<style>
+<div class="box">
+<h2>Try JavaScript!</h2>
+<p id="message">Click the button below 👇</p>
+<button onclick="sayHi()">Click Me</button>
+</div>
+
+<script>
+function sayHi() {
+  document.getElementById("message").innerHTML = "Hello bro! JavaScript is working! 🎉";
+}
+</script>
+body { font-family: Arial; margin: 0; background: #eef2f7; text-align: center; }
+.header { background: #0077b5; color: white; padding: 40px 20px; }
+.header img { width: 120px; height: 120px; border-radius: 50%; border: 4px solid white; }
+.box { background: white; padding: 20px; margin: 20px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.skill { display: inline-block; background: #0077b5; color: white; padding: 8px 15px; margin: 5px; border-radius: 20px; }
+button { background: #0077b5; color: white; padding: 12px 25px; border: none; border-radius: 25px; font-size: 16px; }
+</style>
+</head>
+<body>
+
+<div class="header">
+<img src="myphoto.jpg">
+<h1>Hi, I'm Vishal Prathwi Shetty👋</h1>
+<p>BCA 2nd Year Student | Aspiring Web Developer</p>
+</div>
+
+<div class="box">
+<h2>About Me</h2>
+<p>I'm a BCA student learning HTML, CSS and JavaScript. My goal is to become a Web Developer and build beautiful websites.</p>
+</div>
+
+<div class="box">
+<h2>My Skills</h2>
+<span class="skill">HTML</span>
+<span class="skill">CSS</span>
+<span class="skill">JavaScript</span>
+<span class="skill">Communication</span>
+<span class="skill">Problem Solving</span>
+</div>
+
+<div class="box">
+<h2>My Projects</h2>
+<p>🚀 <b>Portfolio Website</b> - My first website</p>
+<p>✅ <b><a href="todo.html">To-Do App</a></b> - Add + Delete tasks</p>
+<p>🧮 <b><a href="calculator.html">Calculator App</a></b> - Add, Subtract, Multiply, Divide</p>
+<p>⏳ <b>Weather App</b> - Coming Soon</p>
+</div>
+
+<div class="box">
+<a href="https://www.linkedin.com/in/vishal-prathwi-shetty-7a2094385">
+<button>Connect on LinkedIn</button>
+</a>
+</div>
+
+</body>
+</html>
